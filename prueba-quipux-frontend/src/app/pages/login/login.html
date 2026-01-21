@@ -1,0 +1,18 @@
+<h2>Iniciar sesión</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <label>Usuario
+    <input formControlName="usuario" />
+  </label>
+
+  <label>Contraseña
+    <input type="password" formControlName="contraseña" />
+  </label>
+
+  <button type="submit" [disabled]="form.invalid || loading">Entrar</button>
+</form>
+
+<p class="error" *ngIf="error">{{ error }}</p>
+<p class="hint">Tip: admin / admin123</p>
+
+

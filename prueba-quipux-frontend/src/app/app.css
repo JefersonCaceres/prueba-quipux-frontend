@@ -1,0 +1,8 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+.topbar { display:flex; gap:1rem; padding:.5rem .75rem; background:#20232a; }
+.topbar a { color:#61dafb; text-decoration:none; }
+.container { padding: 1rem; }
+label { display:block; margin:.5rem 0; }
+input { padding:.4rem; }
+button { padding:.4rem .7rem; cursor:pointer; }
+.hint { color:#b00; }
