@@ -1,1 +1,12 @@
-<p>genres works!</p>
+<h2>Géneros</h2>
+
+<button (click)="loadGenres()" [disabled]="loading">
+  {{ loading ? 'Cargando...' : 'Cargar géneros' }}
+</button>
+
+<p *ngIf="error" style="color:#b00">{{ error }}</p>
+
+<ul>
+  <li *ngFor="let g of genres">{{ g }}</li>
+</ul>
+

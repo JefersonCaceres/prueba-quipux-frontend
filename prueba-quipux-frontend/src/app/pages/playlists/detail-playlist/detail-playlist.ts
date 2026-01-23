@@ -1,7 +1,9 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
-import { PlaylistService, PlaylistResponse } from '../../../services/playlist.service';
+import { PlaylistService } from '../../../services/playlist.service';
+import { PlaylistResponse } from '../../../models/playlist';
+
 
 @Component({
   standalone: true,

@@ -24,8 +24,8 @@ export class LoginComponent {
   ) {
     // y ahora sí, inicialízalo aquí
     this.form = this.fb.group({
-      usuario: ['', Validators.required],
-      contraseña: ['', Validators.required], // o 'contrasena' si prefieres sin tilde
+      username: ['', Validators.required],
+      password: ['', Validators.required], // o 'contrasena' si prefieres sin tilde
     });
   }
 

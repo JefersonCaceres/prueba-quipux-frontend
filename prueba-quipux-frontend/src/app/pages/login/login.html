@@ -1,12 +1,12 @@
 <h2>Iniciar sesión</h2>
 
-<form [formGroup]="form" (ngSubmit)="submit()">
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
   <label>Usuario
-    <input formControlName="usuario" />
+    <input formControlName="username" />
   </label>
 
   <label>Contraseña
-    <input type="password" formControlName="contraseña" />
+    <input type="password" formControlName="password" />
   </label>
 
   <button type="submit" [disabled]="form.invalid || loading">Entrar</button>
